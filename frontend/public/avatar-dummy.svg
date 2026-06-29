@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-label="Dummy profile avatar">
+  <rect width="80" height="80" rx="20" fill="#0ea5e9" />
+  <circle cx="40" cy="28" r="16" fill="#ffffff" opacity="0.9" />
+  <path d="M24 64c0-11 9-20 16-20s16 9 16 20H24Z" fill="#ffffff" opacity="0.85" />
+</svg>
